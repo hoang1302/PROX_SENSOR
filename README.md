@@ -2,6 +2,12 @@
 
 Flexible capacitive proximity sensor PCB for wearable on-body detection. The design uses an Azoteq IQS7223C sensor IC and two sensing areas with separate reference electrodes.
 
+<p align="center">
+  <img src="docs/pcb-3d-perspective.png" alt="3D view of the PROX_SENSOR flexible PCB with two sensing electrodes, IQS7223C and an eight-contact FPC tail" width="850">
+</p>
+
+<p align="center"><em>Altium Designer 3D render of the component and electrode side.</em> <a href="docs/pcb-3d.png">Full bottom view</a></p>
+
 ## Hardware overview
 
 - IQS7223C001QNR in a 3 x 3 mm QFN-20 package
@@ -17,6 +23,12 @@ Flexible capacitive proximity sensor PCB for wearable on-body detection. The des
 | REF1 | CRx1/CTx1 (pin 6) | SNS_REF1 |
 | PAD2 | CRx2 (pin 7) | SNS_PAD2 |
 | REF2 | CRx3/CTx3 (pin 8) | SNS_REF2 |
+
+## Schematic
+
+[![PROX_SENSOR schematic showing the FPC interface, two capacitive sensing channels and reference electrodes, and IQS7223C power and communication connections](docs/schematic.png)](docs/schematic.png)
+
+Click the schematic to view it at full resolution.
 
 ## Design files
 
