@@ -1,0 +1,30 @@
+# Local archives and Altium recovery files
+/_local/
+**/History/
+**/__Previews/
+*.PrjPcbStructure
+*.PrjPCBStructure
+*.SchDoc.Zip
+*.PcbDoc.Zip
+*.SchLib.Zip
+*.PcbLib.Zip
+*.PrjPcb.Zip
+*.~*
+*.bak
+*.lck
+*.lock
+~$*
+
+# Generated Altium outputs (publish verified releases separately)
+/Project Outputs for */
+/Project Logs for */
+/BOM/
+/Pick Place/
+/Gerber/
+/NC Drill/
+*.VirtualBOM
+*.DrcLog
+
+# Windows files
+Thumbs.db
+Desktop.ini
